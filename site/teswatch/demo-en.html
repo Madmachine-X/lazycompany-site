@@ -116,7 +116,7 @@ var TIPS={
  usage:['Tesla API cost','This month\'s estimated cost from how often the app asked Tesla. Tesla credits up to $10 a month. Detailed logging pauses automatically at the limit.'],
  setdrive:['Drive history setting','Reads speed, power and battery only while driving. Pick an interval to see the estimated monthly cost.'],
  setaudio:['Record while driving','When on, the phone mic records during drive logging. Let passengers know you are recording.'],
- setcrash:['Crash alert','After a hard impact, if the car stays still, a 30-second countdown starts, then up to 3 chosen contacts get a location text and the audio. You can cancel on the watch too.'],
+ setcrash:['Crash alert','After a hard impact, if the car stays still, a 60-second countdown starts. If you don\'t cancel it, your SMS app opens with a location text for up to 3 chosen contacts, and you press send yourself. You can cancel on the watch too.'],
  setcharge:['Charging history setting','Reads every 5 minutes, only while charging.'],
  setstation:['Find charging station','Off by default. When on, the charging location is sent to a server to find the nearby station name. When off, only the location is kept on the phone.'],
  setstatus:['Status history setting','Turns on version, tyre and sleep logs.'],
@@ -198,7 +198,7 @@ var S={
   '<div class="tw-sec">Phone app settings</div><div class="tw-panel">'+
    sw('Drive history','Reads speed, power and battery only while driving','setdrive',1)+'<div class="tw-hr"></div>'+
    sw('Record while driving','Phone mic audio for your dashcam clips','setaudio',1)+'<div class="tw-hr"></div>'+
-   sw('Crash alert','Texts your location to chosen contacts after a hard impact','setcrash',0)+'<div class="tw-hr"></div>'+
+   sw('Crash alert','Opens a location text to chosen contacts after a hard impact','setcrash',0)+'<div class="tw-hr"></div>'+
    sw('Charging history','Every 5 min, only while charging','setcharge',1)+'<div class="tw-hr"></div>'+
    sw('Find charging station','When off, only the location is kept','setstation',0)+'<div class="tw-hr"></div>'+
    sw('Status history','Version, tyres, sleep','setstatus',1)+'<div class="tw-hr"></div>'+
